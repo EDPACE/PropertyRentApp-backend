@@ -1,0 +1,24 @@
+---
+description: Scopes review-specific logic.
+alwaysApply: false
+---
+# Reviews Module
+
+## Features
+- Post reviews for properties
+- Rating 1–5 stars
+- View reviews per property
+
+## Endpoints
+- POST `/properties/{id}/reviews`
+- GET `/properties/{id}/reviews`
+# Reviews Module
+
+## Features
+- Post reviews for properties
+- Rating 1–5 stars
+- View reviews per property
+
+## Endpoints
+- POST `/properties/{id}/reviews`
+- GET `/properties/{id}/reviews`

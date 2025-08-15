@@ -1,0 +1,36 @@
+---
+description: Needed only when coding auth logic.
+alwaysApply: false
+---
+# Auth Module
+
+## Features
+- OTP login via phone number
+- JWT issued after successful OTP verification
+- OTP expiry: 5 minutes
+- Max attempts: 3 per phone number
+
+## Endpoints
+- POST `/auth/request-otp`
+- POST `/auth/verify-otp`
+
+## Implementation
+- Use Twilio for SMS OTP
+- Store OTP in Redis with expiry
+- Validate phone number format
+# Auth Module
+
+## Features
+- OTP login via phone number
+- JWT issued after successful OTP verification
+- OTP expiry: 5 minutes
+- Max attempts: 3 per phone number
+
+## Endpoints
+- POST `/auth/request-otp`
+- POST `/auth/verify-otp`
+
+## Implementation
+- Use Twilio for SMS OTP
+- Store OTP in Redis with expiry
+- Validate phone number format

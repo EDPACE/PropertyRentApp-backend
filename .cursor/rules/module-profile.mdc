@@ -1,0 +1,24 @@
+---
+description: Applies to user profile changes.
+alwaysApply: false
+---
+# User Module
+
+## Features
+- View & edit profile
+- Change password
+
+## Endpoints
+- GET `/user/profile`
+- PUT `/user/profile`
+- PUT `/user/password`
+# User Module
+
+## Features
+- View & edit profile
+- Change password
+
+## Endpoints
+- GET `/user/profile`
+- PUT `/user/profile`
+- PUT `/user/password`

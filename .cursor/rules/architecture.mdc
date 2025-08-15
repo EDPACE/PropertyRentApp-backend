@@ -1,0 +1,71 @@
+---
+alwaysApply: true
+---
+# RentApp Backend Architecture Rules
+
+## Tech Stack
+- Backend: .NET 8 Web API (C#)
+- ORM: Entity Framework Core
+- Database: SQL Server
+- Real-time: SignalR
+- Authentication: JWT-based auth + OTP login
+- Deployment: AWS
+
+## Architecture Layers
+1. **Domain Layer**
+   - Entities
+   - Value Objects
+   - Domain Interfaces
+2. **Application Layer**
+   - DTOs
+   - Services / Use Cases
+   - Application Interfaces
+3. **Infrastructure Layer**
+   - EF Core DbContext
+   - Repositories
+   - Third-party API integrations
+4. **Presentation Layer**
+   - Controllers
+   - API Endpoints
+   - Swagger UI
+
+## Conventions
+- PascalCase for class & method names
+- camelCase for variables & parameters
+- All async I/O with `async/await`
+- DTOs separated from Entities
+- No business logic in controllers
+# RentApp Backend Architecture Rules
+
+## Tech Stack
+- Backend: .NET 8 Web API (C#)
+- ORM: Entity Framework Core
+- Database: SQL Server
+- Real-time: SignalR
+- Authentication: JWT-based auth + OTP login
+- Deployment: AWS
+
+## Architecture Layers
+1. **Domain Layer**
+   - Entities
+   - Value Objects
+   - Domain Interfaces
+2. **Application Layer**
+   - DTOs
+   - Services / Use Cases
+   - Application Interfaces
+3. **Infrastructure Layer**
+   - EF Core DbContext
+   - Repositories
+   - Third-party API integrations
+4. **Presentation Layer**
+   - Controllers
+   - API Endpoints
+   - Swagger UI
+
+## Conventions
+- PascalCase for class & method names
+- camelCase for variables & parameters
+- All async I/O with `async/await`
+- DTOs separated from Entities
+- No business logic in controllers

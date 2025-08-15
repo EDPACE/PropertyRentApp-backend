@@ -1,0 +1,44 @@
+---
+alwaysApply: true
+---
+
+
+---
+
+## **03-database.mdc**
+```md
+# Database Rules
+
+## ORM
+- Use Entity Framework Core 8
+- Enable lazy loading for related entities
+- Use migrations for schema updates
+
+## Naming
+- Tables: singular names
+- PK: `Id`
+- FK: `<EntityName>Id`
+
+## Relationships
+- One-to-Many: Navigation properties in both entities
+- Many-to-Many: EF join entity
+
+---
+
+## **03-database.mdc**
+```md
+# Database Rules
+
+## ORM
+- Use Entity Framework Core 8
+- Enable lazy loading for related entities
+- Use migrations for schema updates
+
+## Naming
+- Tables: singular names
+- PK: `Id`
+- FK: `<EntityName>Id`
+
+## Relationships
+- One-to-Many: Navigation properties in both entities
+- Many-to-Many: EF join entity

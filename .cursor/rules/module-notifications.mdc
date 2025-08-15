@@ -1,0 +1,4 @@
+---
+description: Handles notification logic . Avoids unnecessary notification code elsewhere.
+alwaysApply: false
+---

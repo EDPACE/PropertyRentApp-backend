@@ -1,0 +1,24 @@
+---
+description: Keeps payment details scoped
+alwaysApply: false
+---
+# Payment Module
+
+## Features
+- Integrate Razorpay
+- Link payment to booking
+- Store payment status
+
+## Endpoints
+- POST `/payments/initiate`
+- POST `/payments/confirm`
+# Payment Module
+
+## Features
+- Integrate Razorpay
+- Link payment to booking
+- Store payment status
+
+## Endpoints
+- POST `/payments/initiate`
+- POST `/payments/confirm`

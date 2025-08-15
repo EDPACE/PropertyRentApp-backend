@@ -1,0 +1,46 @@
+---
+alwaysApply: true
+---
+
+# API Guidelines
+
+## REST Conventions
+
+- Resource names are plural nouns
+- Use HTTP verbs for actions:
+  - GET for fetch
+  - POST for create
+  - PUT for update
+  - DELETE for delete
+- Return proper HTTP status codes
+
+## Response Format
+
+```json
+{
+  "success": true,
+  "data": {},
+  "errors": []
+}
+```
+# API Guidelines
+
+## REST Conventions
+
+- Resource names are plural nouns
+- Use HTTP verbs for actions:
+  - GET for fetch
+  - POST for create
+  - PUT for update
+  - DELETE for delete
+- Return proper HTTP status codes
+
+## Response Format
+
+```json
+{
+  "success": true,
+  "data": {},
+  "errors": []
+}
+```

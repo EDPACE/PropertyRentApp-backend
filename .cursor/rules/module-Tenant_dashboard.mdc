@@ -1,0 +1,11 @@
+---
+description: Dashboard-specific context only.
+alwaysApply: false
+---
+
+# Tenant Dashboard
+
+- View active bookings
+- View recommendations# Tenant Dashboard
+- View active bookings
+- View recommendations

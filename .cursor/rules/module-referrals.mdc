@@ -1,0 +1,29 @@
+---
+description: Scopes referral logic.
+alwaysApply: false
+---
+# Referrals Module
+
+## Features
+
+- Generate referral code
+- Track referral signups
+- Apply discounts
+
+## Endpoints
+
+- GET `/referrals/code`
+- POST `/referrals/apply`
+
+# Referrals Module
+
+## Features
+
+- Generate referral code
+- Track referral signups
+- Apply discounts
+
+## Endpoints
+
+- GET `/referrals/code`
+- POST `/referrals/apply`

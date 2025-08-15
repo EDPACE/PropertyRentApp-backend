@@ -1,0 +1,20 @@
+---
+alwaysApply: true
+---
+
+# Security Rules
+
+- Use JWT for authentication
+- Store secrets in environment variables
+- Encrypt sensitive data before storing
+- Use HTTPS everywhere
+- Limit failed login attempts
+- Sanitize all inputs
+# Security Rules
+
+- Use JWT for authentication
+- Store secrets in environment variables
+- Encrypt sensitive data before storing
+- Use HTTPS everywhere
+- Limit failed login attempts
+- Sanitize all inputs

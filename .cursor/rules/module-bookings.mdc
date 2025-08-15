@@ -1,0 +1,26 @@
+---
+description: Avoids confusion in unrelated code.
+alwaysApply: false
+---
+# Booking Module
+
+## Features
+- Create booking
+- View booking details
+- Cancel booking (rules apply)
+
+## Endpoints
+- POST `/bookings`
+- GET `/bookings/{id}`
+- DELETE `/bookings/{id}`
+# Booking Module
+
+## Features
+- Create booking
+- View booking details
+- Cancel booking (rules apply)
+
+## Endpoints
+- POST `/bookings`
+- GET `/bookings/{id}`
+- DELETE `/bookings/{id}`

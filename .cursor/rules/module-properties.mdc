@@ -1,0 +1,32 @@
+---
+description: Keeps it focused on property features.
+alwaysApply: false
+---
+# Properties Module
+
+## Features
+- List properties with filters (location, price, type)
+- Search by keywords
+- Property details page with images, amenities
+
+## Endpoints
+- GET `/properties`
+- GET `/properties/{id}`
+
+## Implementation
+- Pagination (default 10 per page)
+- Search using EF Core LINQ queries
+# Properties Module
+
+## Features
+- List properties with filters (location, price, type)
+- Search by keywords
+- Property details page with images, amenities
+
+## Endpoints
+- GET `/properties`
+- GET `/properties/{id}`
+
+## Implementation
+- Pagination (default 10 per page)
+- Search using EF Core LINQ queries
